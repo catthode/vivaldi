@@ -1,5 +1,12 @@
 {
   "name": "Vivaldi",
-  "icon": "fa-solid fa-compass",
-  "description": "High contrast, pure OLED theme for the Vivaldi browser."
+  "description": "Browser chrome theme available from the Vivaldi Themes store.",
+  "keywords": "vivaldi browser theme store",
+  "icon": {
+    "glyph": "◉"
+  },
+  "install": {
+    "text": "Install Catthode from Vivaldi Themes",
+    "copy": "Catthode for Vivaldi — https://themes.vivaldi.net/themes/wOkJy5aAJmd/"
+  }
 }
